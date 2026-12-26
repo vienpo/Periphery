@@ -21,3 +21,5 @@ build/
 known_devices.json
 
 build*/
+
+!engine/tests/fixtures/*.pcap
